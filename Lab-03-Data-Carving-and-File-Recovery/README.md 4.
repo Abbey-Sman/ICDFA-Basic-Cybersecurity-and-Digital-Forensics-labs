@@ -1,0 +1,36 @@
+# Lab 3: Data Carving and File Recovery
+
+## Course
+ICDFA – Digital Forensics Practical
+
+## Practical Overview
+This practical focuses on data carving and file recovery techniques used in digital forensics. It demonstrates how deleted files and embedded content can be identified, recovered, examined and verified.
+
+## Objectives
+- Examine binary files using `xxd`.
+- Identify file signatures and headers.
+- Analyse forensic images using The Sleuth Kit.
+- Detect embedded files using Binwalk.
+- Recover deleted files using Scalpel.
+- Verify recovered evidence using MD5 and SHA-256 hashes.
+
+## Tools Used
+- Kali Linux
+- The Sleuth Kit
+- Binwalk
+- Scalpel
+- xxd
+- 7-Zip
+- Python and Pandas
+
+## Evidence and Deliverables
+- Practical report in PDF format.
+- Screenshots showing commands and analysis results.
+- Recovered files and hash verification results.
+
+## Repository Structure
+- `Practical_Report.pdf` – Complete practical report.
+- `Screenshots/` – Screenshots documenting the practical procedures and results.
+
+## Author
+Suleiman Abbey Bello
